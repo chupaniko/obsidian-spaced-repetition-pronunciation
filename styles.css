@@ -1,0 +1,12 @@
+.sr-card-container .sr-content .sr-pronunciation-button {
+  display: inline-flex;
+  vertical-align: middle;
+  margin-inline-start: 0.4em;
+  min-width: 32px;
+  min-height: 32px;
+}
+
+.is-mobile .sr-card-container .sr-content .sr-pronunciation-button {
+  min-width: 44px;
+  min-height: 44px;
+}
