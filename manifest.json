@@ -1,7 +1,7 @@
 {
   "id": "spaced-repetition-pronunciation",
   "name": "Spaced Repetition Pronunciation",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "minAppVersion": "1.2.8",
   "description": "Adds a pronunciation button to English cards in Spaced Repetition.",
   "author": "chupaniko",

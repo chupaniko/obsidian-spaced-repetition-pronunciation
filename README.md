@@ -10,6 +10,26 @@ For manual installation, copy the assets from the [latest release](https://githu
 
 Установите и включите Spaced Repetition. Откройте просмотр карточек из заметки `english.md`. У вопроса на латинице появится кнопка озвучки. Плагин использует системную речь en-US. Карточки с пропусками не поддерживаются.
 
+## Выбор заметок
+
+Откройте Settings → Spaced Repetition Pronunciation → Notes to pronounce. Укажите по одной заметке на строку и нажмите Apply.
+
+```text
+Languages/Business.md
+Vocabulary/Travel.md
+english
+```
+
+Путь с расширением задаёт конкретный файл от корня хранилища. Имя без папки и расширения совпадает с одноимёнными заметками во всех папках. По умолчанию разрешено `english`. Пустой список отключает кнопки. Если Spaced Repetition передаёт только имя, при неоднозначном пути кнопка не появится. Включите показ контекста карточек для резервного распознавания.
+
+Пример для заметки из списка с тегом вашей колоды. Кнопка появляется у вопроса на латинице, скрыта у кириллицы и карточек с пропусками.
+
+```markdown
+#flashcards
+morning::утро
+вечер::evening
+```
+
 ## Development and releases
 
 Use Node.js 22. Run `npm ci`, `npm run build` and `npm test`. For local deployment set `OBSIDIAN_VAULT` to the vault path, run `npm run deploy:local` and reload the plugin.
